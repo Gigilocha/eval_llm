@@ -1,0 +1,7 @@
+# Конфиг оценки SFT
+sft_eval:
+  perplexity: {enabled: true}
+  benchmark: {enabled: true, max_samples: 500}
+  occupancy: {enabled: false}  # Для SFT не так важно
+  instruction_following: {enabled: true, metric: "rouge"}
+  generation_samples: {enabled: true, num_samples: 10}

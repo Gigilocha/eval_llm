@@ -1,0 +1,40 @@
+benchmark:
+  seed: 42
+
+  # Языки бенчмарков 
+  languages:
+    # Бенчмарки на русском языке
+    ru:
+      sources:
+        - {
+          type: mc,                                # Тип бенчмарка (mc - Multiple Choice (Выбор из вариантов), qa - question answering (вопрос-ответ))
+          name: ruMMLU-pro,
+          kind: hf,
+          location: "t-tech/ruMMLU-pro",
+          subset: null,
+          split: null,
+          question_field: question,
+          options_field: options,
+          answer_field: answer,
+          revision: main,
+          license:,
+          filters: null # [{field: , value: }]
+        }
+
+    # Бенчмарки на английском языке
+    en: 
+      sources:
+        - {
+          type: mc,
+          name: MMLU-Pro,
+          kind: hf,
+          location: "TIGER-Lab/MMLU-Pro",
+          subset: null,
+          split: null,
+          question_field: question,
+          options_field: options,
+          answer_field: answer,
+          revision: main,
+          license:,
+          filters: null # [{field: , value: }]
+        }

@@ -1,0 +1,8 @@
+# Конфиг оценки Alignment
+alignment_eval:
+  type: dpo
+  perplexity: {enabled: true}
+  benchmark: {enabled: true, max_samples: 500}
+  occupancy: {enabled: false}
+  preference_accuracy: {enabled: true}  # Проверяем, выбирает ли модель chosen вместо rejected
+  generation_samples: {enabled: true, num_samples: 10}
